@@ -4,17 +4,9 @@
 
 <br />
 
-<a href="https://github.com/MuhireMax"><img src="https://img.shields.io/badge/GitHub-MuhireMax-0F172A?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-</a> 
-<a href="https://www.linkedin.com/in/muhiremax"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <img src="https://img.shields.io/badge/Burundian-0F766E?style=flat-square" alt="Based in Burundi" />
-<p>
-
 
 <img src="https://img.shields.io/badge/Focus-Web%20%C2%B7%20Mobile%20%C2%B7%20FinTech-0F172A?style=flat-square" alt="Focus areas" />
-
-
-</p>
 
 </div>
 
@@ -101,12 +93,13 @@ I enjoy turning ideas into working software, learning through building, and usin
 I'm interested in connecting with developers, collaborating on meaningful projects, and learning from people building useful technology.
 
 <p align="center">
-  <a href="https://github.com/MuhireMax"><img src="https://img.shields.io/badge/GitHub-Follow%20my%20work-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
+  <a href="https://www.linkedin.com/in/muhiremax"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="20" alt="LinkedIn" /> <img src="https://img.shields.io/badge/Get in Touch-ffffff?style=flat-square" alt="Get in Touch" /></a>
+
 </p>
 
 <div align="center">
 
-<sub>Building with curiosity. Learning by doing. Creating with purpose.</sub>
+<sub>ALWAYS CLEAN & COOL 😎✌️</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,45:0F172A,100:020617&height=90&section=footer" width="100%" alt="" />
 </div>
