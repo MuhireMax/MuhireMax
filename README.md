@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,55:0F172A,100:0F766E&height=200&section=header&text=MUHIRE%20MAX&fontSize=54&fontColor=F1F5F9&fontAlignY=44&desc=Software%20Engineer%20%E2%80%94%20Full-Stack%20%26%20Mobile%20Development&descAlignY=68&descSize=16&descColor=99F6E4" alt="Muhire Max, Software Engineer: Full-Stack and Mobile Development" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,55:0F172A,100:0F766E&height=200&section=header&text=MUHIRE%20MAX&fontSize=54&fontColor=F1F5F9&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20and%20Mobile%20Development&descAlignY=60&descSize=16&descColor=99F6E4" alt="Muhire Max, Software Engineer" />
 
 <br />
 
@@ -108,6 +108,5 @@ I'm interested in connecting with developers, collaborating on meaningful projec
 
 <sub>Building with curiosity. Learning by doing. Creating with purpose.</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F766E,45:0F172A,100:020617&height=90&section=footer" width="100%" alt="" />
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,45:0F172A,100:020617&height=90&section=footer" width="100%" alt="" />
 </div>
