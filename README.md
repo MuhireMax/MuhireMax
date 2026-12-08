@@ -96,19 +96,6 @@ I enjoy turning ideas into working software, learning through building, and usin
 
 <br />
 
-## GitHub Activity
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=MuhireMax&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&title_color=2DD4BF&icon_color=2DD4BF" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhireMax&layout=compact&theme=github_dark&hide_border=true&langs_count=8&title_color=2DD4BF" alt="Most used languages" />
-
-<img width="70%" src="https://streak-stats.demolab.com?user=MuhireMax&theme=github-dark&hide_border=true&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF" alt="Contribution streak" />
-
-</div>
-
-<br />
-
 ## Connect
 
 I'm interested in connecting with developers, collaborating on meaningful projects, and learning from people building useful technology.
